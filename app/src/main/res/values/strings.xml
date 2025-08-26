@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Calculator</string>
+    <string name="n1">Number 1</string>
+    <string name="h1">Enter # 1</string>
+    <string name="n2">Number 2</string>
+    <string name="h2">Enter # 2</string>
+    <string name="b1">+</string>
+    <string name="b2">-</string>
+    <string name="b3">x</string>
+    <string name="b4">/</string>
+    <string name="ans">Answer</string>
+    <string name="back">BACK</string>
+</resources>
